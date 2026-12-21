@@ -1,0 +1,3 @@
+# full registry snapshot (24 MB); rebuild with scripts/collect.py
+data/data.json
+__pycache__/

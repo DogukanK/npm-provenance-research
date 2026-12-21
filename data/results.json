@@ -1,0 +1,250 @@
+{
+ "packages": 1000,
+ "latest_with_provenance": [
+  341,
+  34.1,
+  36.1
+ ],
+ "latest_via_trusted_publishing": [
+  341,
+  34.1,
+  36.0
+ ],
+ "ever_had_provenance": [
+  346,
+  34.6
+ ],
+ "downgrade_any_version": [
+  72,
+  7.2
+ ],
+ "downgrade_stable": [
+  49,
+  4.9
+ ],
+ "downgrade_stable_share_of_ever_att": 14.2,
+ "downgrade_stable_by_human_account": 42,
+ "latest_is_downgrade": [
+  1,
+  [
+   "rxjs"
+  ]
+ ],
+ "trusted_publishing_then_token_release": [
+  19,
+  [
+   "uuid",
+   "nanoid",
+   "undici",
+   "pnpm",
+   "vite",
+   "encodeurl",
+   "tinyexec",
+   "fastq",
+   "rollup",
+   "@smithy/core",
+   "@smithy/node-http-handler",
+   "@noble/hashes",
+   "axios",
+   "protobufjs",
+   "tailwind-merge",
+   "fast-xml-parser",
+   "@hono/node-server",
+   "@octokit/openapi-types",
+   "pino"
+  ]
+ ],
+ "latest_with_install_hooks": [
+  3,
+  0.3,
+  {
+   "postinstall": 3,
+   "preinstall": 1
+  },
+  [
+   [
+    "esbuild",
+    [
+     "postinstall"
+    ]
+   ],
+   [
+    "pnpm",
+    [
+     "postinstall",
+     "preinstall"
+    ]
+   ],
+   [
+    "core-js",
+    [
+     "postinstall"
+    ]
+   ]
+  ]
+ ],
+ "qix_packages_now": {
+  "chalk": {
+   "v": "6.0.1",
+   "att": false,
+   "tp": false
+  },
+  "debug": {
+   "v": "4.4.3",
+   "att": false,
+   "tp": false
+  },
+  "ansi-styles": {
+   "v": "7.0.0",
+   "att": false,
+   "tp": false
+  },
+  "strip-ansi": {
+   "v": "7.2.0",
+   "att": false,
+   "tp": false
+  },
+  "supports-color": {
+   "v": "11.0.0",
+   "att": false,
+   "tp": false
+  },
+  "wrap-ansi": {
+   "v": "11.0.0",
+   "att": false,
+   "tp": false
+  },
+  "ansi-regex": {
+   "v": "6.6.0",
+   "att": false,
+   "tp": false
+  },
+  "color-convert": {
+   "v": "3.1.3",
+   "att": false,
+   "tp": false
+  },
+  "color-name": {
+   "v": "2.1.1",
+   "att": false,
+   "tp": false
+  },
+  "slice-ansi": {
+   "v": "10.0.1",
+   "att": false,
+   "tp": false
+  },
+  "is-arrayish": {
+   "v": "0.3.4",
+   "att": false,
+   "tp": false
+  },
+  "error-ex": {
+   "v": "1.3.4",
+   "att": false,
+   "tp": false
+  }
+ },
+ "top20": [
+  [
+   "semver",
+   true,
+   true
+  ],
+  [
+   "minimatch",
+   true,
+   true
+  ],
+  [
+   "debug",
+   false,
+   false
+  ],
+  [
+   "ansi-styles",
+   false,
+   false
+  ],
+  [
+   "brace-expansion",
+   true,
+   true
+  ],
+  [
+   "lru-cache",
+   true,
+   true
+  ],
+  [
+   "ms",
+   false,
+   false
+  ],
+  [
+   "commander",
+   false,
+   false
+  ],
+  [
+   "picomatch",
+   false,
+   false
+  ],
+  [
+   "string-width",
+   false,
+   false
+  ],
+  [
+   "strip-ansi",
+   false,
+   false
+  ],
+  [
+   "ansi-regex",
+   false,
+   false
+  ],
+  [
+   "tslib",
+   false,
+   false
+  ],
+  [
+   "@types/node",
+   false,
+   false
+  ],
+  [
+   "supports-color",
+   false,
+   false
+  ],
+  [
+   "chalk",
+   false,
+   false
+  ],
+  [
+   "wrap-ansi",
+   false,
+   false
+  ],
+  [
+   "emoji-regex",
+   true,
+   true
+  ],
+  [
+   "balanced-match",
+   true,
+   true
+  ],
+  [
+   "glob",
+   true,
+   true
+  ]
+ ]
+}

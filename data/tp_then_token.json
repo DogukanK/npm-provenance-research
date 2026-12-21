@@ -1,0 +1,500 @@
+[
+ {
+  "name": "uuid",
+  "dl": 1718426237,
+  "first_tp": [
+   "14.0.0",
+   "2026-04-19"
+  ],
+  "token": [
+   {
+    "v": "13.0.1",
+    "t": "2026-04-29",
+    "user": "broofa",
+    "att": false,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "nanoid",
+  "dl": 1716843775,
+  "first_tp": [
+   "5.1.12",
+   "2026-06-18"
+  ],
+  "token": [
+   {
+    "v": "3.3.14",
+    "t": "2026-06-20",
+    "user": "ai",
+    "att": false,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "undici",
+  "dl": 1582280591,
+  "first_tp": [
+   "7.16.0",
+   "2025-09-09"
+  ],
+  "token": [
+   {
+    "v": "6.22.0",
+    "t": "2025-10-03",
+    "user": "matteo.collina",
+    "att": false,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "pnpm",
+  "dl": 1550056427,
+  "first_tp": [
+   "10.20.0",
+   "2025-10-28"
+  ],
+  "token": [
+   {
+    "v": "11.0.0",
+    "t": "2026-04-28",
+    "user": "pnpmuser",
+    "att": true,
+    "backport": false
+   },
+   {
+    "v": "11.0.1",
+    "t": "2026-04-29",
+    "user": "pnpmuser",
+    "att": true,
+    "backport": false
+   },
+   {
+    "v": "11.0.2",
+    "t": "2026-04-30",
+    "user": "pnpmuser",
+    "att": true,
+    "backport": false
+   },
+   {
+    "v": "11.0.3",
+    "t": "2026-04-30",
+    "user": "pnpmuser",
+    "att": true,
+    "backport": false
+   },
+   {
+    "v": "11.0.4",
+    "t": "2026-05-02",
+    "user": "pnpmuser",
+    "att": true,
+    "backport": false
+   },
+   {
+    "v": "11.0.5",
+    "t": "2026-05-04",
+    "user": "pnpmuser",
+    "att": true,
+    "backport": false
+   },
+   {
+    "v": "11.0.6",
+    "t": "2026-05-05",
+    "user": "pnpmuser",
+    "att": true,
+    "backport": false
+   },
+   {
+    "v": "10.34.0",
+    "t": "2026-05-27",
+    "user": "pnpmuser",
+    "att": false,
+    "backport": true
+   },
+   {
+    "v": "10.34.1",
+    "t": "2026-05-27",
+    "user": "pnpmuser",
+    "att": false,
+    "backport": true
+   },
+   {
+    "v": "10.34.2",
+    "t": "2026-06-10",
+    "user": "pnpmuser",
+    "att": false,
+    "backport": true
+   },
+   {
+    "v": "10.34.3",
+    "t": "2026-06-11",
+    "user": "pnpmuser",
+    "att": false,
+    "backport": true
+   },
+   {
+    "v": "10.34.4",
+    "t": "2026-06-18",
+    "user": "pnpmuser",
+    "att": false,
+    "backport": true
+   },
+   {
+    "v": "10.34.5",
+    "t": "2026-07-10",
+    "user": "pnpmuser",
+    "att": false,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "vite",
+  "dl": 1259841999,
+  "first_tp": [
+   "7.1.3",
+   "2025-08-19"
+  ],
+  "token": [
+   {
+    "v": "7.0.7",
+    "t": "2025-09-08",
+    "user": "vitebot",
+    "att": true,
+    "backport": false
+   },
+   {
+    "v": "6.3.6",
+    "t": "2025-09-08",
+    "user": "vitebot",
+    "att": true,
+    "backport": true
+   },
+   {
+    "v": "5.4.20",
+    "t": "2025-09-08",
+    "user": "vitebot",
+    "att": true,
+    "backport": true
+   },
+   {
+    "v": "6.3.7",
+    "t": "2025-10-14",
+    "user": "vitebot",
+    "att": true,
+    "backport": true
+   },
+   {
+    "v": "6.4.0",
+    "t": "2025-10-15",
+    "user": "vitebot",
+    "att": true,
+    "backport": true
+   },
+   {
+    "v": "7.0.8",
+    "t": "2025-10-20",
+    "user": "vitebot",
+    "att": true,
+    "backport": false
+   },
+   {
+    "v": "6.4.1",
+    "t": "2025-10-20",
+    "user": "vitebot",
+    "att": true,
+    "backport": true
+   },
+   {
+    "v": "5.4.21",
+    "t": "2025-10-20",
+    "user": "vitebot",
+    "att": true,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "encodeurl",
+  "dl": 1045120497,
+  "first_tp": [
+   "3.0.0",
+   "2026-10-29"
+  ],
+  "token": [
+   {
+    "v": "1.0.3",
+    "t": "2026-11-12",
+    "user": "blakeembrey",
+    "att": false,
+    "backport": true
+   },
+   {
+    "v": "2.0.2",
+    "t": "2026-11-12",
+    "user": "blakeembrey",
+    "att": false,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "tinyexec",
+  "dl": 1037742741,
+  "first_tp": [
+   "1.0.2",
+   "2025-11-04"
+  ],
+  "token": [
+   {
+    "v": "1.2.0",
+    "t": "2026-05-23",
+    "user": "43081j",
+    "att": false,
+    "backport": false
+   },
+   {
+    "v": "1.2.1",
+    "t": "2026-05-23",
+    "user": "43081j",
+    "att": true,
+    "backport": false
+   },
+   {
+    "v": "1.2.2",
+    "t": "2026-05-23",
+    "user": "43081j",
+    "att": true,
+    "backport": false
+   }
+  ]
+ },
+ {
+  "name": "fastq",
+  "dl": 811141913,
+  "first_tp": [
+   "1.20.0",
+   "2025-12-23"
+  ],
+  "token": [
+   {
+    "v": "1.20.2",
+    "t": "2026-08-28",
+    "user": "matteo.collina",
+    "att": false,
+    "backport": false
+   },
+   {
+    "v": "1.20.4",
+    "t": "2026-12-14",
+    "user": "matteo.collina",
+    "att": false,
+    "backport": false
+   }
+  ]
+ },
+ {
+  "name": "rollup",
+  "dl": 727997192,
+  "first_tp": [
+   "4.52.4",
+   "2025-10-03"
+  ],
+  "token": [
+   {
+    "v": "2.80.0",
+    "t": "2026-02-22",
+    "user": "lukastaegert",
+    "att": false,
+    "backport": true
+   },
+   {
+    "v": "3.30.0",
+    "t": "2026-02-22",
+    "user": "lukastaegert",
+    "att": false,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "@smithy/core",
+  "dl": 682350297,
+  "first_tp": [
+   "3.24.6",
+   "2026-06-01"
+  ],
+  "token": [
+   {
+    "v": "3.33.0",
+    "t": "2026-08-14",
+    "user": "aws-sdk-bot",
+    "att": false,
+    "backport": false
+   }
+  ]
+ },
+ {
+  "name": "@smithy/node-http-handler",
+  "dl": 676848857,
+  "first_tp": [
+   "4.7.6",
+   "2026-06-01"
+  ],
+  "token": [
+   {
+    "v": "4.11.0",
+    "t": "2026-08-14",
+    "user": "aws-sdk-bot",
+    "att": false,
+    "backport": false
+   }
+  ]
+ },
+ {
+  "name": "@noble/hashes",
+  "dl": 675697235,
+  "first_tp": [
+   "2.2.0",
+   "2026-04-11"
+  ],
+  "token": [
+   {
+    "v": "1.8.1",
+    "t": "2026-12-07",
+    "user": "paulmillr",
+    "att": false,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "axios",
+  "dl": 635144169,
+  "first_tp": [
+   "1.13.4",
+   "2026-01-27"
+  ],
+  "token": [
+   {
+    "v": "0.30.3",
+    "t": "2026-02-18",
+    "user": "jasonsaayman",
+    "att": false,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "protobufjs",
+  "dl": 579178634,
+  "first_tp": [
+   "7.5.6",
+   "2026-04-28"
+  ],
+  "token": [
+   {
+    "v": "6.11.6",
+    "t": "2026-05-03",
+    "user": "fenster",
+    "att": false,
+    "backport": true
+   },
+   {
+    "v": "8.6.2",
+    "t": "2026-06-09",
+    "user": "dcode",
+    "att": false,
+    "backport": false
+   }
+  ]
+ },
+ {
+  "name": "tailwind-merge",
+  "dl": 493968913,
+  "first_tp": [
+   "3.4.0",
+   "2025-11-09"
+  ],
+  "token": [
+   {
+    "v": "2.6.1",
+    "t": "2026-01-30",
+    "user": "dcas",
+    "att": false,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "fast-xml-parser",
+  "dl": 491729904,
+  "first_tp": [
+   "5.9.1",
+   "2026-06-17"
+  ],
+  "token": [
+   {
+    "v": "4.5.7",
+    "t": "2026-07-02",
+    "user": "amitgupta",
+    "att": false,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "@hono/node-server",
+  "dl": 458040551,
+  "first_tp": [
+   "2.0.6",
+   "2026-06-22"
+  ],
+  "token": [
+   {
+    "v": "1.19.15",
+    "t": "2026-07-24",
+    "user": "yusukebe",
+    "att": false,
+    "backport": true
+   }
+  ]
+ },
+ {
+  "name": "@octokit/openapi-types",
+  "dl": 407061903,
+  "first_tp": [
+   "28.0.0",
+   "2026-08-01"
+  ],
+  "token": [
+   {
+    "v": "29.0.0",
+    "t": "2026-08-27",
+    "user": "wolfy1339",
+    "att": false,
+    "backport": false
+   }
+  ]
+ },
+ {
+  "name": "pino",
+  "dl": 350568422,
+  "first_tp": [
+   "9.9.1",
+   "2025-09-03"
+  ],
+  "token": [
+   {
+    "v": "9.14.0",
+    "t": "2025-10-18",
+    "user": "matteo.collina",
+    "att": false,
+    "backport": true
+   }
+  ]
+ }
+]

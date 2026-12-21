@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 532" width="760" height="532" role="img" aria-label="Releases published without trusted publishing after the package adopted it, per package">
+<style>text{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;fill:#191919}.dim{fill:#666666}.a{fill:#257de0}.b{fill:#f47230}@media(prefers-color-scheme:dark){text{fill:#efefef}.dim{fill:#9c9c9c}.a{fill:#338ced}.b{fill:#e76624}}</style>
+<text x="0" y="16" style="font-weight:600;font-size:13px">Releases without trusted publishing, after the package adopted it</text>
+<rect class="a" x="0" y="30" width="12" height="12" rx="2"/><text class="dim" x="18" y="40">patch to an older major</text>
+<rect class="b" x="200" y="30" width="12" height="12" rx="2"/><text class="dim" x="218" y="40">current or newer line</text>
+<text class="dim" x="205" y="75" text-anchor="end">pnpm</text>
+<rect class="a" x="215.0" y="64" width="231.1" height="14" rx="2"/>
+<rect class="b" x="448.1" y="64" width="269.9" height="14" rx="2"/>
+<text x="724.0" y="75">13</text>
+<text class="dim" x="205" y="99" text-anchor="end">vite</text>
+<rect class="a" x="215.0" y="88" width="231.1" height="14" rx="2"/>
+<rect class="b" x="448.1" y="88" width="75.7" height="14" rx="2"/>
+<text x="529.8" y="99">8</text>
+<text class="dim" x="205" y="123" text-anchor="end">tinyexec</text>
+<rect class="b" x="215.0" y="112" width="114.5" height="14" rx="2"/>
+<text x="335.5" y="123">3</text>
+<text class="dim" x="205" y="147" text-anchor="end">encodeurl</text>
+<rect class="a" x="215.0" y="136" width="75.7" height="14" rx="2"/>
+<text x="296.7" y="147">2</text>
+<text class="dim" x="205" y="171" text-anchor="end">fastq</text>
+<rect class="b" x="215.0" y="160" width="75.7" height="14" rx="2"/>
+<text x="296.7" y="171">2</text>
+<text class="dim" x="205" y="195" text-anchor="end">protobufjs</text>
+<rect class="a" x="215.0" y="184" width="36.8" height="14" rx="2"/>
+<rect class="b" x="253.8" y="184" width="36.8" height="14" rx="2"/>
+<text x="296.7" y="195">2</text>
+<text class="dim" x="205" y="219" text-anchor="end">rollup</text>
+<rect class="a" x="215.0" y="208" width="75.7" height="14" rx="2"/>
+<text x="296.7" y="219">2</text>
+<text class="dim" x="205" y="243" text-anchor="end">@hono/node-server</text>
+<rect class="a" x="215.0" y="232" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="243">1</text>
+<text class="dim" x="205" y="267" text-anchor="end">@noble/hashes</text>
+<rect class="a" x="215.0" y="256" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="267">1</text>
+<text class="dim" x="205" y="291" text-anchor="end">@octokit/openapi-types</text>
+<rect class="b" x="215.0" y="280" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="291">1</text>
+<text class="dim" x="205" y="315" text-anchor="end">@smithy/core</text>
+<rect class="b" x="215.0" y="304" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="315">1</text>
+<text class="dim" x="205" y="339" text-anchor="end">@smithy/node-http-handler</text>
+<rect class="b" x="215.0" y="328" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="339">1</text>
+<text class="dim" x="205" y="363" text-anchor="end">axios</text>
+<rect class="a" x="215.0" y="352" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="363">1</text>
+<text class="dim" x="205" y="387" text-anchor="end">fast-xml-parser</text>
+<rect class="a" x="215.0" y="376" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="387">1</text>
+<text class="dim" x="205" y="411" text-anchor="end">nanoid</text>
+<rect class="a" x="215.0" y="400" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="411">1</text>
+<text class="dim" x="205" y="435" text-anchor="end">pino</text>
+<rect class="a" x="215.0" y="424" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="435">1</text>
+<text class="dim" x="205" y="459" text-anchor="end">tailwind-merge</text>
+<rect class="a" x="215.0" y="448" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="459">1</text>
+<text class="dim" x="205" y="483" text-anchor="end">undici</text>
+<rect class="a" x="215.0" y="472" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="483">1</text>
+<text class="dim" x="205" y="507" text-anchor="end">uuid</text>
+<rect class="a" x="215.0" y="496" width="36.8" height="14" rx="2"/>
+<text x="257.8" y="507">1</text>
+</svg>
